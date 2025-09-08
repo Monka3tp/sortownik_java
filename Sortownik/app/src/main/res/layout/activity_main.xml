@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sortownik"
+        android:gravity="center"
+        android:textSize="35sp">
+    </TextView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Od: "
+            android:textSize="25sp">
+
+        </TextView>
+        <EditText
+            android:id="@+id/odEdit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="111"
+            android:textSize="25sp">
+        </EditText>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Do: "
+            android:textSize="25sp">
+
+        </TextView>
+        <EditText
+            android:id="@+id/doEdit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="111"
+            android:textSize="25sp">
+        </EditText>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ile: "
+            android:textSize="25sp">
+
+        </TextView>
+        <EditText
+            android:id="@+id/ileEdit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="111"
+            android:textSize="25sp">
+        </EditText>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/losujButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Losuj"
+        android:textSize="20sp">
+    </Button>
+
+    <EditText
+        android:id="@+id/liczbyEdit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+    </EditText>
+
+    <RadioButton
+        android:id="@+id/babelkoweButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="bąbelkowe">
+
+    </RadioButton>
+    <RadioButton
+        android:id="@+id/wyborButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="przez wybór">
+
+    </RadioButton>
+    <Button
+        android:id="@+id/sortujButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Sortuj"
+        android:textSize="20sp">
+    </Button>
+
+
+</LinearLayout>
