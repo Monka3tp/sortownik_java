@@ -91,20 +91,28 @@
         android:layout_height="wrap_content">
     </EditText>
 
-    <RadioButton
-        android:id="@+id/babelkoweButton"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="bąbelkowe">
+<!--    <RadioButton-->
+<!--        android:id="@+id/babelkoweButton"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="bąbelkowe">-->
 
-    </RadioButton>
-    <RadioButton
-        android:id="@+id/wyborButton"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="przez wybór">
+<!--    </RadioButton>-->
+<!--    <RadioButton-->
+<!--        android:id="@+id/wyborButton"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="przez wybór">-->
 
-    </RadioButton>
+<!--    </RadioButton>-->
+
+    <Spinner
+        android:id="@+id/spinner"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:entries="@array/sort_method">
+    </Spinner>
     <Button
         android:id="@+id/sortujButton"
         android:layout_width="wrap_content"

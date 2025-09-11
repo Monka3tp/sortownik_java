@@ -4,6 +4,7 @@ import android.os.Bundle;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.RadioButton;
+import android.widget.Spinner;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -31,8 +32,9 @@ public class MainActivity extends AppCompatActivity {
         EditText doEdit = findViewById(R.id.doEdit);
         EditText ileEdit = findViewById(R.id.ileEdit);
         EditText liczbyEdit = findViewById(R.id.liczbyEdit);
-        RadioButton babelkoweButton = findViewById(R.id.babelkoweButton);
-        RadioButton wyborButton = findViewById(R.id.wyborButton);
+       // RadioButton babelkoweButton = findViewById(R.id.babelkoweButton);
+        //RadioButton wyborButton = findViewById(R.id.wyborButton);
+        Spinner spinner = findViewById(R.id.spinner); //TRZEBA WPISAC DO STRINGS.XML
         Button losujButton = findViewById(R.id.losujButton);
         Button sortujButton = findViewById(R.id.sortujButton);
 
@@ -45,7 +47,7 @@ public class MainActivity extends AppCompatActivity {
             int ile = Integer.parseInt(ileEdit.getText().toString());
             for (int i = 0; i < ile; i++) {
                 int los = generator.nextInt(doZakres - od + 1) + od;
-                //int los = generator.nextInt(od, doZakres); tak robimy w nowszej wersji
+                //int los = generator.nextInt(od, doZakres);
                 listaLiczb.add(los);
             }
             liczbyEdit.setText(listaLiczb.toString());
@@ -54,12 +56,11 @@ public class MainActivity extends AppCompatActivity {
 
         sortujButton.setOnClickListener(v -> {
             ArrayList<Integer> posortowana = new ArrayList<>(listaLiczb);
-            if (babelkoweButton.isChecked()) {
+            if(spinner.getSelectedItemPosition() == 0){
                 babelkowe(posortowana);
-            } else if (wyborButton.isChecked()){
+            } else{
                 przezWybor(posortowana);
             }
-            liczbyEdit.setText(posortowana.toString());
         });
 
 
