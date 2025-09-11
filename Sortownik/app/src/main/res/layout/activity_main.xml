@@ -31,7 +31,7 @@
             android:id="@+id/odEdit"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="111"
+            android:text=""
             android:textSize="25sp">
         </EditText>
     </LinearLayout>
@@ -51,7 +51,7 @@
             android:id="@+id/doEdit"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="111"
+            android:text=""
             android:textSize="25sp">
         </EditText>
     </LinearLayout>
@@ -71,7 +71,7 @@
             android:id="@+id/ileEdit"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="111"
+            android:text=""
             android:textSize="25sp">
         </EditText>
     </LinearLayout>

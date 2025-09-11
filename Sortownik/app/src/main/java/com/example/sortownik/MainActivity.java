@@ -11,7 +11,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-import java.util.LinkedList;
+import java.util.ArrayList;
 import java.util.Random;
 
 public class MainActivity extends AppCompatActivity {
@@ -37,18 +37,62 @@ public class MainActivity extends AppCompatActivity {
         Button sortujButton = findViewById(R.id.sortujButton);
 
 
-        LinkedList listaLiczb = new LinkedList();
         Random generator = new Random();
-        for(int odEdit; i<36; i++) {
-            listaLiczb.add(generator);
-        }
-
+        ArrayList<Integer> listaLiczb = new ArrayList<>();
         losujButton.setOnClickListener(v -> {
+            int od = Integer.parseInt(odEdit.getText().toString());
+            int doZakres = Integer.parseInt(doEdit.getText().toString());
+            int ile = Integer.parseInt(ileEdit.getText().toString());
+            for (int i = 0; i < ile; i++) {
+                int los = generator.nextInt(doZakres - od + 1) + od;
+                listaLiczb.add(los);
+            }
+            liczbyEdit.setText(listaLiczb.toString());
 
         });
 
         sortujButton.setOnClickListener(v -> {
-
+            ArrayList<Integer> posortowana = new ArrayList<>(listaLiczb);
+            if (babelkoweButton.isChecked()) {
+                babelkowe(posortowana);
+            } else if (wyborButton.isChecked()){
+                przezWybor(posortowana);
+            }
+            liczbyEdit.setText(posortowana.toString());
         });
+
+
+    }
+
+    //porownujemy sasiadujace elementy i zamieniamy je miejscami jesli sa w zlej kolejnosci
+    private void babelkowe(ArrayList<Integer> lista) {
+        for (int i = 0; i < lista.size(); i++) {
+            for (int j = 0; j < lista.size() - 1; j++) {
+                if (lista.get(j) > lista.get(j + 1)) {
+                    int temp = lista.get(j + 1);
+                    lista.set(j + 1, lista.get(j));
+                    lista.set(j, temp);
+                }
+            }
+        }
+
+
+    }
+    //przechodzi przez liste, znajduje namniejszy elem i przerzuca go na pierwsze miejsce, powtarza dopoki nie posortuje
+    private void przezWybor(ArrayList<Integer> lista) {
+        int n = lista.size();
+        for (int i = 0; i < n - 1; i++) {
+            int minIndex = i;
+            for (int j = i + 1; j < n; j++) {
+                if (lista.get(j) < lista.get(minIndex)) {
+                    minIndex = j;
+                }
+            }
+            int temp = lista.get(i);
+            lista.set(i, lista.get(minIndex));
+            lista.set(minIndex, temp);
+
+        }
+
     }
 }
