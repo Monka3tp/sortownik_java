@@ -45,6 +45,7 @@ public class MainActivity extends AppCompatActivity {
             int ile = Integer.parseInt(ileEdit.getText().toString());
             for (int i = 0; i < ile; i++) {
                 int los = generator.nextInt(doZakres - od + 1) + od;
+                //int los = generator.nextInt(od, doZakres); tak robimy w nowszej wersji
                 listaLiczb.add(los);
             }
             liczbyEdit.setText(listaLiczb.toString());
